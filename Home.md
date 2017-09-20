@@ -21,8 +21,8 @@ This project has been realized by [GeCo] group.
 
 These interfaces are available in the URL, <http://www.bioinformatics.deib.polimi.it/GMQL/interfaces/>.
 
-[swagger-image]: swagger.png "Screen shot from GMQL REST API by using swagger"
-[gmql-web-image]: gmql-web.png "Screen shot from GMQL REST API by using swagger"
+[swagger-image]: images/swagger.png "Screen shot from GMQL REST API by using swagger"
+[gmql-web-image]: images/gmql-web.png "Screen shot from GMQL REST API by using swagger"
 
 [GMQL]: https://github.com/DEIB-GECO/GMQL
 [GMQL-WEB]: https://github.com/DEIB-GECO/GMQL-WEB
