@@ -43,9 +43,9 @@ $ git clone https://github.com/DEIB-GECO/GMQL.git
 > **Note:** If you have already did previous step, please update the your local folder by entering into that directory and synchronize with the latest version with the command below:
 
 ```shell
->$ cd GMQL
->$ git pull
->$ cd ..
+$ cd GMQL
+$ git pull
+$ cd ..
 ```
 
 And then compile and install the project in your local maven repository:
