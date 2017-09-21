@@ -109,11 +109,10 @@ Please copy the file where you want to initiate your application and then unzip 
 For the framework, you need to configure _conf/application.conf_ file. Parameters below are important to set before start the application:
 
 
-```nix
-databasePath = "~/gmql/gmql.database"
-play.http.context = /gmql-rest/
+```
+databasePath="~/gmql/gmql.database"
+play.http.context=/gmql-rest/
 http.port=8000
-
 ```
 
 
