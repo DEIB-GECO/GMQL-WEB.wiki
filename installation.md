@@ -61,14 +61,14 @@ $ cd ..
 
 ## Installation of GMQL WEB package
 ### Download and deploy
-If compilation and installation of [GMQL] project is successful, then the latest version of the [GMQL-WEB] package is ready to download and deploy. First of all, download the source code of the project:
+If compilation and installation of [GMQL] project is successful, then the latest version of the [GMQL-WEB] package is ready to be downloaded and deployed. First of all, download the source code of the project:
 
 ```shell
 $ git clone https://github.com/DEIB-GECO/GMQL-WEB.git
 ```
 
 
->**Note:** If you have already did previous step, please update the your local folder by entering into that directory and synchronize with the latest version with the command below:
+>**Note:** If you have already did previous step, please update your local folder by entering into that directory and synchronize with the latest version with the command below:
 
 >```shell
 >$ cd GMQL-WEB
@@ -79,7 +79,7 @@ $ git clone https://github.com/DEIB-GECO/GMQL-WEB.git
 
 
 
-And then deploying the GMQL-WEB application:
+And then deploy the GMQL-WEB application:
 
 ```shell
 $ cd GMQL-WEB
@@ -88,12 +88,12 @@ $ cd ..
 ```
 
 
-If the deployment is success then you can see a message similar to below:
+If the deployment is successful, then you can see a message similar to the one below:
 > \[info\] Your package is ready in /path/to/project/GMQL-WEB/target/universal/gmql-rest-\<VERSION\>.zip
 
-Please copy the file where you want to initiate your application and then unzip the created package.
+Please copy the file where you like to initiate your application and then unzip the created package.
 
-> You can use the commands to unzip and then change directory to it:
+> You can use the commands to unzip the package; then, change the directory to the unzipped one:
 > ```shell
 > $ cp target/universal/gmql-rest-\<VERSION\>.zip /path/to/install/
 > $ cd /path/to/install/
@@ -105,8 +105,8 @@ Please copy the file where you want to initiate your application and then unzip 
 
 
 ### Configuration
-#### Application conf
-For the framework, you need to configure _conf/application.conf_ file. Parameters below are important to set before start the application:
+#### Application configuration
+For the framework, you need to configure _conf/application.conf_ file. It is important to set the parameters below before starting the application:
 
 
 ```
@@ -117,26 +117,26 @@ http.port=8000
 
 
 where
->**databasePath**: shows where the user database saved as a single file in your local file system.
+>**databasePath**: shows where the user database is saved as a single file in your local file system.
 
->**play.http.context**: is application main url
+>**play.http.context**: is the application main url
 
 >**http.port**: is the port where the web server is running
 
 
-**Note:** if you want to enable [play-mailer] for the user password recovery module, please check the [documentation][play-mailer-2.4] and apply in the _conf/application.conf_ file.
+**Note:** if you want to enable [play-mailer] for the user password recovery module, please check the [documentation][play-mailer-2.4] and apply it in the _conf/application.conf_ file.
 
 
 #### GMQL core configuration
-For all the parameters that needs to be defined here, please refer to [GMQL configurations][GMQL-configurations] documentation.
+For all the parameters that need to be defined here, please refer to [GMQL configurations][GMQL-configurations] documentation.
 These files are available in the _conf/gmql-conf_ directory.
 
-Note: You can user   **LIB_DIR_LOCAL** to your local maven repository directory( _~/.m2/repository/it/polimi/genomics/GMQL-Cli/2.0/_)
+Note: You can use **LIB_DIR_LOCAL** to your local maven repository directory( _~/.m2/repository/it/polimi/genomics/GMQL-Cli/2.0/_)
 
 
 
 ## Application server start
-After the configurations has been done, you can start the application server with command below:
+After the configuration has been done, you can start the application server with the command below:
 
 ```shell
 $ bin/gmql-rest
