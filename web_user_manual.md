@@ -39,7 +39,7 @@ The main page before login into the system is shown in the image below:
 
 GMQL login page          |
 :-------------------------:|
-<img src="screenshots/login.png" alt="gmql login page" width="100%" >|
+<img src="screenshots/login-new.png" alt="gmql login page" width="100%" >|
 
 
 
