@@ -103,8 +103,8 @@ GMQL metadata browser result     |
   <img src="screenshots/metadata_browser.png" width="50%"/>|
 
 
-Users can then use the Metadata browser to progressively create a GMQL *SELECT* statement on a repository dataset, by adding simple predicates as shown in as in the figure above. The dataset is profiled and hence the user sees the cardinality of result samples after applying conjunctive conditions.
-When the condition executed with the test button, it shows the, hence the user sees the cardinality of result samples after applying conjunctive conditions. When the condition is executed,
+Users can then use the Metadata browser to progressively create a GMQL *SELECT* statement on a repository dataset, by adding simple predicates as shown in the figure above. The dataset is profiled and hence the user can see the number of result samples that are obtained after applying conjunctive conditions.
+When the condition is executed with the test button, the user can see the cardinality of the result samples after applying conjunctive conditions. When the condition is executed,
 it generates a tabular view of the metadata of the samples which satisfy the selection; Figure below shows the metadata attributes and their values of the *RefSeqGenes* sample.
 
 GMQL metadata browser result    |
@@ -112,5 +112,5 @@ GMQL metadata browser result    |
   <img src="screenshots/metadata-refseq-gene.png"  width="100%"/>|
 
 
-The table can be download from the menu above with different file format to analyze locally.
+The table can be downloaded from the menu above in different file formats to be analyzed locally.
 
