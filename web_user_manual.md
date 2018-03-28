@@ -2,7 +2,7 @@
 
 [GMQL-WEB] project is designed and implemented to make [GMQL] project publicly available through the web and easy to use by biologist and bioinformaticians.
 
-Two main services have been developed: the _web service REST API_ and, on top of it, a _web interface_. Both of them are serving the same functionality, i.e., browsing the datasets of genomic features and biological/clinical metadata that we collected in our system repository such as ENCODE and TCGA, building GMQL queries upon them, and efficiently run such queries on thousands of samples in several heterogeneous datasets. Furthermore, by using the user management system, private datasets can be uploaded and used together with the ones available in the GMQL repository.
+Two main services have been developed: the _web service REST API_ and, on top of it, a _web interface_. Both of them are serving the same functionality, i.e., browsing the datasets of genomic features and biological/clinical metadata that we collected in our system repository (such as those from ENCODE, Roadmap Epigenomics and TCGA), building GMQL queries upon them, and efficiently run such queries on thousands of samples in several heterogeneous datasets. Furthermore, by using the user management system, private datasets can be uploaded and used together with the ones available in the GMQL repository.
 GMQL REST API is planned to be used by an external system that can communicate to REST services over HTTP.
 
 The [Play Framework] 2.4 has been used and all the functionality are RESTful compatible.
