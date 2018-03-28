@@ -2,7 +2,7 @@
 
 [GMQL-WEB] project is designed and implemented to make [GMQL] project publicly available through the web and easy to use by biologist and bioinformaticians.
 
-Two main services have been developed: the _web service REST API_ and, on top of it, a _web interface_. Both of them are serving the same functionality, i.e., browsing the datasets of genomic features and biological/clinical metadata that we collected in our system repository (such as those from ENCODE, Roadmap Epigenomics and TCGA), building GMQL queries upon them, and efficiently run such queries on thousands of samples in several heterogeneous datasets. Furthermore, by using the user management system, private datasets can be uploaded and used together with the ones available in the GMQL repository.
+Two main services have been developed: the _web service REST API_ and, on top of it, a _web interface_. Both of them are serving the same functionalities, i.e., browsing the datasets of genomic features and biological/clinical metadata that we collected in our system repository (such as those from ENCODE, Roadmap Epigenomics and TCGA, as well as annotations from GENCODE and RefSeq), building GMQL queries upon them, and efficiently run such queries on thousands of samples in several heterogeneous datasets. Furthermore, by using the user management system, private datasets can be uploaded and used together with the ones available in the GMQL repository.
 GMQL REST API is planned to be used by an external system that can communicate to REST services over HTTP.
 
 The [Play Framework] 2.4 has been used and all the functionality are RESTful compatible.
@@ -63,18 +63,18 @@ GMQL main page       |
 GMQL page is divided into the 5 sections:
 
 **A - Dataset browser:**
-It provides the public (such as ENCODE, TCGA,...)  and private dataset information. From this menu, a user can manipulate(add/delete/download) the private datasets and also extract the information about the datasets by **right clicking** on the dataset or samples. There is also a possibility to load into the USCS browser by using USCS  button.
+It provides the public (such as ENCODE, Roadmap Epigenomics, TCGA, GENCODE, RefSeq, ...)  and private dataset information. From this menu, a user can manipulate(add/delete/download) the private datasets and also extract the information about the datasets by **right clicking** on the dataset or samples. There is also the possibility to load and view them in the UCSC Genome Browser by using UCSC button.
 
-**B - Query editor:** The GMQL query is composed in this area. By using the drop-down menu upper left, a user can load the previous queries saved in the system and they can also delete them. The default shortcuts for the editor can be found in https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts. One of the important features of the editor with GMQL is autocompletion of query statements, please use *CTRL + space* to use it.
+**B - Query editor:** The GMQL query is composed in this area. By using the drop-down menu on the upper right side, a user can load or delete his/her previous queries saved in the system. The default shortcuts for the editor can be found in https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts. One of the important features of the editor is the autocompletion of GMQL query statements; please use *CTRL + space* to use it.
 
-**C - Query execution controller:** After the query is composed in the _query editor_, it is compiled/executed in this module. Also, the execution status is available in this module.
+**C - Query execution controller:** After the query is composed in the _query editor_, it can be compiled/executed using the buttons in this module. Also, the execution status is shown in this module, and further details of user executions are here available as well.
 
-**D - Metadata browser:** It is possible to analyze the metadata and create the metadata part of the GMQL *SELECT* statement in metadata browser. Please check the metadata browser section below for further information.
+**D - Metadata browser:** It is possible to analyze the metadata and create the metadata part of a GMQL *SELECT* statement using the metadata browser. Please check the metadata browser section below for further information.
 
-**E - Sample metadata:** The metadata of selected sample is available in this section.
+**E - Sample metadata:** The metadata of the selected sample are shown in this section.
 
 
-**F - Schema:** The schema information of selected dataset is available in this section.
+**F - Schema:** The schema information of the selected dataset is available in this section.
 
 ### Dataset browser
 
