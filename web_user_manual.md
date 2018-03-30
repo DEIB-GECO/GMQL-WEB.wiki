@@ -113,3 +113,4 @@ GMQL metadata browser result    |
 
 The generated table can be downloaded from the menu above in different file formats, to be analyzed locally.
 
+A comprehensive set of GMQL example queries is available in the top menu of the Web interface (Example Queries), where they can be directly executed.
