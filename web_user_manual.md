@@ -65,7 +65,7 @@ GMQL page is divided into the 5 sections:
 **A - Dataset browser:**
 It provides the public (such as ENCODE, Roadmap Epigenomics, TCGA, GENCODE, RefSeq, ...)  and private dataset information. From this menu, a user can manipulate(add/delete/download) the private datasets and also extract the information about the datasets by **right clicking** on the dataset or samples. There is also the possibility to load and view them in the UCSC Genome Browser by using UCSC button.
 
-**B - Query editor:** The GMQL query is composed in this area. By using the drop-down menu on the upper right side, a user can load or delete his/her previous queries saved in the system. The default shortcuts for the editor can be found in https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts. One of the important features of the editor is the autocompletion of GMQL query statements; please use *CTRL + space* to use it.
+**B - Query editor:** The GMQL query is composed in this area. By using the drop-down menu on the upper right side, a user can load or delete his/her previous queries saved in the system. The default shortcuts for the editor can be found in https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts. One of the important features of the editor is the autocompletion of GMQL query statements; please use *CTRL + space* shortcut to activate it.
 
 **C - Query execution controller:** After the query is composed in the _query editor_, it can be compiled/executed using the buttons in this module. Also, the execution status is shown in this module, and further details of user executions are here available as well.
 
