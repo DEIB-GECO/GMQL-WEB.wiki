@@ -113,5 +113,17 @@ GMQL metadata browser result    |
 
 The generated table can be downloaded from the menu above in different file formats, to be analyzed locally.
 
+### Admin page
+GMQL admin page       |
+:-------------------------:|
+<img src="screenshots/web_ui_admin_page.png" alt="gmql admin page" width="100%"/>|
+
+Admin users can access the administration page by clicking on "Admin page" in the top navigation bar. The Admin Page presents the list of registered users (associated to one of the three categories <code>BASIC</code>, <code>PRO</code> and <code>ADMIN</code>) and the count for <code>GUEST</code> users. An admin user can change the category of another user by selecting the new type from the drop-down list and applying the changes by clicking on the "Update" button. 
+
+Note 1: The first Admin user is the first user who registers to the system.
+
+Note 2: An admin user is prevented from updating his own category.
+
+<hr>
 
 A comprehensive set of GMQL example queries is available in the top menu of the Web interface (_Example Queries_), where they can be directly executed.
