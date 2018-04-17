@@ -1,4 +1,4 @@
-The file formats are available in the formats below.
+The file formats that the system directly supports are the following:
 - __BED6:__	http://genome.ucsc.edu/FAQ/FAQformat.html#format1
 - __BedGraph:__	http://genome.ucsc.edu/goldenPath/help/bedgraph.html
 - __NarrowPeak:__	http://genome.ucsc.edu/FAQ/FAQformat.html#format12
