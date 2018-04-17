@@ -1,4 +1,4 @@
-The file formats that the system directly supports are the following:
+The data file standard formats that the system directly supports are the following:
 - __BED6:__	http://genome.ucsc.edu/FAQ/FAQformat.html#format1
 - __BedGraph:__	http://genome.ucsc.edu/goldenPath/help/bedgraph.html
 - __NarrowPeak:__	http://genome.ucsc.edu/FAQ/FAQformat.html#format12
@@ -6,10 +6,10 @@ The file formats that the system directly supports are the following:
 - __VCF:__ https://samtools.github.io/hts-specs/VCFv4.2.pdf
 
 
-A user can upload in *Custom* format to use their own *GTF* or *TAB* format.
-It is recommended to download one of the ready to use the schema in the [_gmql_conf_](https://github.com/DEIB-GECO/GMQL-WEB/tree/master/conf/gmql_conf) folder and correct field definition with respect to their datasets.
-The file type is defined by *type* attribute in the *gmqlSchema* element.
+The user can upload data files in any of the above format, or in *Custom* *GTF* or *TAB-delimited* format, by providing a XML schema file describing the attributes and their type of own data files.
+To create a own XML schema file, it is recommended to download one of the ready to use schema in the [_gmql_conf_](https://github.com/DEIB-GECO/GMQL-WEB/tree/master/conf/gmql_conf) folder and modify its field/attribute names and types according to the own *GTF* or *TAB-delimited* data file format.
+In the XML schema file, attribute type is defined by the *type* attribute in the *gmqlSchema* element.
 
 
 
-For details in GMQL schema format in XML, please check the directory [GMQL-WEB/conf/gmql_conf/](https://github.com/DEIB-GECO/GMQL-WEB/tree/master/conf/gmql_conf).
+For details about GMQL schema format in XML, please check the directory [GMQL-WEB/conf/gmql_conf/](https://github.com/DEIB-GECO/GMQL-WEB/tree/master/conf/gmql_conf).
