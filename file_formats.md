@@ -11,4 +11,4 @@ To create a own XML schema file, it is recommended to download one of the ready 
 
 
 
-For details about GMQL schema format in XML, please check the directory [GMQL-WEB/conf/gmql_conf/](https://github.com/DEIB-GECO/GMQL-WEB/tree/master/conf/gmql_conf) and paper Masseroli,M. *et al*. (2016) Modeling and interoperability of heterogeneous genomic big data for integrative processing and querying. *Methods*, 111, 3-11. [[PDF]](http://ac.els-cdn.com/S1046202316303012/1-s2.0-S1046202316303012-main.pdf?_tid=4634201e-8fb1-11e6-8d5e-00000aab0f6c&acdnat=1476190403_6a5315db43a36c062daba90eb3d29e0a)
+For details about GMQL schema format in XML, please check the directory [GMQL-WEB/conf/gmql_conf/](https://github.com/DEIB-GECO/GMQL-WEB/tree/master/conf/gmql_conf) and paper Masseroli *et al*. (2016) [[PDF]](http://ac.els-cdn.com/S1046202316303012/1-s2.0-S1046202316303012-main.pdf?_tid=4634201e-8fb1-11e6-8d5e-00000aab0f6c&acdnat=1476190403_6a5315db43a36c062daba90eb3d29e0a).
