@@ -5,7 +5,7 @@
 - Linux (Ubuntu/Debian is recommended)
 - JDK 8 or higher
 
-### Download
+## Download
 Download the latest stable version from the https://github.com/DEIB-GECO/GMQL-WEB/releases, unzip it and get into the unzipped folder. 
 
 
