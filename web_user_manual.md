@@ -63,7 +63,7 @@ GMQL main page       |
 GMQL page is divided into the 5 sections:
 
 **A - Dataset browser:**
-It provides the public (such as ENCODE, Roadmap Epigenomics, TCGA, GENCODE, RefSeq, ...)  and private dataset information. From this menu, a user can manipulate(add/delete/download) the private datasets and also extract the information about the datasets by **right clicking** on the dataset or samples. There is also the possibility to load and view them in the UCSC Genome Browser by using UCSC button.
+It provides the public (such as ENCODE, Roadmap Epigenomics, TCGA, GENCODE, RefSeq, ...)  and private dataset information. From this menu, a user can manipulate (add/delete/download) the private datasets and also extract the information about the datasets by **right clicking** on the dataset or samples. There is also the possibility to load and view them in the UCSC Genome Browser by using UCSC button.
 
 **B - Query editor:** The GMQL query is composed in this area. By using the drop-down menu on the upper right side, a user can load or delete his/her previous queries saved in the system. The default shortcuts for the editor can be found in https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts. One of the important features of the editor is the autocompletion of GMQL query statements; please use *CTRL + space* shortcut to activate it.
 
@@ -78,13 +78,20 @@ It provides the public (such as ENCODE, Roadmap Epigenomics, TCGA, GENCODE, RefS
 
 ### Dataset browser
 
+Upload new dataset     |
+:-------------------------:|
+<img src="screenshots/upload-dataset.png" width="40%"/>|
+
+By choosing the option "Add" at the bottom of the dataset browser, the user can upload his/her own dataset, in alternative to using public datasets. It is required to provide a name for the dataset (no spaces allowed, as to standard Java variable naming) and to specify the type of the file ([here](https://github.com/DEIB-GECO/GMQL-WEB/wiki/file_formats) for supported formats). In the section "Files" the user can choose files to upload, ensuring they are conform with the specified file type.
+In case the "Custom (GTF or tab-delimited)" option is chosen, the user must also upload a custom schema file.
+Dataset creation is finalized by pressing the "Upload" button. The new dataset is now visible in the _Private_ folder of the dataset browser.
 
 GMQL dataset info     |
 :-------------------------:|
 <img src="screenshots/dataset-info.png" width="40%"/>|
 
 
-The context menu of a dataset or a sample (available by right-clicking on the dataset/sample) enable the user to get the operations available on the dataset as shown above. These operations are :
+The context menu of a dataset or a sample (available by right-clicking on the dataset/sample) enables the user to get the operations available on the dataset as shown above. These operations are :
 
 **Show info:** It opens a dialog to show the profile of the dataset and also some extra information about the dataset, such as description, upload data, etc.
 
