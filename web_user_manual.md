@@ -80,7 +80,7 @@ It provides the public (such as ENCODE, Roadmap Epigenomics, TCGA, GENCODE, RefS
 
 Upload new dataset     |
 :-------------------------:|
-<img src="screenshots/upload-dataset.png" width="40%"/>|
+<img src="screenshots/upload-dataset.png" width="60%"/>|
 
 By choosing the option **Add** at the bottom of the dataset browser, the user can upload his/her own dataset, in alternative to using public datasets. It is required to provide a name for the dataset (no spaces allowed, as to standard Java variable naming) and to specify the type of the file ([here](https://github.com/DEIB-GECO/GMQL-WEB/wiki/file_formats) for supported formats). In the section **Files** the user can choose files to upload, ensuring they are conform with the specified file type.
 In case the "Custom (GTF or tab-delimited)" option is chosen, the user must also upload a custom schema file.
