@@ -6,7 +6,7 @@ The data file standard formats directly supported by the system are the followin
 - __VCF:__ https://samtools.github.io/hts-specs/VCFv4.2.pdf
 
 
-The user can upload data files in any of the above formats, ensuring to select the correct "File type" value from the "Add/Upload new dataset" feature on the interface.
+The user can upload data files in any of the above formats, ensuring to select the correct "File type" value from the "Add/Upload new dataset" feature on the Web interface.
 Alternatively, the user can upload data files in a **Custom** format (either *GTF* or *TAB-delimited*). In this case he/she needs to additionally provide an XML schema file which describes the fields (and their types) used in the data files.
 To create one's own XML schema file, it is recommended to download one of the ready-to-use XML schemas in the [__gmql_conf__](https://github.com/DEIB-GECO/GMQL-WEB/tree/master/conf/gmql_conf) folder and modify the described field names and types according to one's *GTF* or *TAB-delimited* data file format. Note that, in the XML schema file, field type is defined by the *type* attribute in the *gmqlSchema* element.
 
